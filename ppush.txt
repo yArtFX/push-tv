@@ -1,0 +1,11 @@
+# Clonar seu repositório
+git clone https://github.com/SEU-USUARIO/teste-push.git
+cd teste-push
+
+# Editar o README (ou criar outro arquivo)
+echo "Meu primeiro push!" >> README.md
+
+# Adicionar, commitar e enviar para o GitHub
+git add .
+git commit -m "primeiro push"
+git push origin main
